@@ -1,17 +1,17 @@
 ## Plano e Estratégia de Testes Adaptada
 
 ### 1. Épico e Estimativa Geral de Esforço em Testes
-- Calcular o risco de um paciente desenvolver uma condição de saúde (ex: diabetes, risco cardiovascular), com base em dados de entrada (idade, IMC, pressão)  - Estimativa difícil
+- Calcular o risco de um paciente desenvolver uma condição de saúde (ex: diabetes, risco cardiovascular), com base em dados de entrada (idade, IMC, pressão)  - Estimativa moderado
 
 ### 2. User Stories e Estimativa de Esforço em Testes
-US01 - Registrar usuário - 6 horas
-US02 - Login - 6 horas
-US03 - Registrar Paciente - 4 horas
-US04 - Buscar pacientes - 3 horas
-US05 - Buscar paciente por ID - 2 horas
-US06 - Atualizar dados do paciente - 3 horas
-US07 - Calcular Risco e Registrar Histórico - 18 horas
-US08 - Buscar Historio do Paciente - 6 horas
+* US01 - Registrar usuário - 6 horas
+* US02 - Login - 6 horas
+* US03 - Registrar Paciente - 4 horas
+* US04 - Buscar pacientes - 3 horas
+* US05 - Buscar paciente por ID - 2 horas
+* US06 - Atualizar dados do paciente - 3 horas
+* US07 - Calcular Risco e Registrar Histórico - 18 horas
+* US08 - Buscar Historio do Paciente - 6 horas
 
 ### 3. Condições de teste e Camadas
 US01 - Registrar usuário
