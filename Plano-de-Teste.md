@@ -49,8 +49,9 @@ US08 - Buscar Historio do Paciente
 * CT2 - Buscar histórico inexistente deve retornar mensagem de não encontrado
 
 ### 4. Missões de Teste Exploratório  
-* Missão 1: Acessar o sistema como médico e tentar cadastrar um paciente com dados inválidos (ex: nome vazio, idade negativa, IMC fora do padrão). 
-* Missão 2: Tentar realizar ações simultâneas em abas diferentes (ex: editar um paciente em uma aba e consultar o histórico em outra) para observar possíveis conflitos ou inconsistências.
+* Missão 1: Usar Heurísticas de Teste como Ataques de Tipos de Dados (Nome longo, Caracteres especiais no nome, Nome inexistente) e Testes de Strings (Strings longas, Caracteres acentuados, Em branco)
+* Missão 2: Acessar o sistema como médico e tentar cadastrar um paciente com dados inválidos (ex: nome vazio, idade negativa, IMC fora do padrão). 
+* Missão 3: Tentar realizar ações simultâneas em abas diferentes (ex: editar um paciente em uma aba e consultar o histórico em outra) para observar possíveis conflitos ou inconsistências.
 
 ### 5. Testes não - funcionais
 * Testes de usabilidade: Verificar se a navegação é intuitiva para médicos e pacientes. Avaliar clareza das mensagens de erro e feedbacks visuais.
