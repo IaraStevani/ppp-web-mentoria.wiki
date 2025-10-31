@@ -1,1 +1,1 @@
-Bem-vindo! Aqui você encontra a documentação relacionada à API Rest para calcular o risco de um paciente desenvolver uma condição de saúde (ex: diabetes, risco cardiovascular), com base em dados de entrada (idade, IMC, pressão).
+Bem-vindo! 
