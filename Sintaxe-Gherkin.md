@@ -1,4 +1,4 @@
-## Sintaxe Gherkin para o sistema de Risco de Saúde
+## Sintaxe Gherkin para o sistema web de Risco de Saúde
 
 Funcionalidade: Tela de Autenticação de Usuários 
 Cenário: Login e Acesso Bem-Sucedido
