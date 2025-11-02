@@ -20,6 +20,17 @@ Cenário: Falha de autenticação (Credenciais Incorretas)
 * Então o sistema deve criar o registro do paciente e exibi-lo na lista
 * E o sistema deve exibir uma mensagem de sucesso na tela
 
+### Funcionalidade: Consulta de Pacientes (Dashboard do Médico - WEB)
+Cenário: Acesso Autorizado à Lista Global
+* Dado que o usuário logado possui o papel "medico" e está na sua Dashboard
+* Quando o Médico acessa a aba "Pacientes"
+* Então o sistema deve carregar e exibir a lista completa dos registros de pacientes em uma tabela
+
+Cenário: Consulta por paciente não Existente
+* Dado que o usuário logado é autenticado
+* Quando o usuário tenta consultar um paciente não existe no sistema
+* Então o sistema deve exibir uma mensagem de "Nenhum paciente encontrado."
+
 ### Funcionalidade: Calcular Risco (WEB)
 Cenário: Cálculo de Risco e Persistência de Histórico
 * Dado que o Médico está visualizando os detalhes de um Paciente
