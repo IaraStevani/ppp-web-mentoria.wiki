@@ -1,4 +1,4 @@
-## Plano e Estratégia de Testes Adaptada - Projeto WEB
+## Plano e Estratégia de Testes Adaptada para o sistema de Risco de Saúde
 
 ### 1. Épico e Estimativa Geral de Esforço em Testes
 - Calcular o risco de um paciente desenvolver uma condição de saúde (ex: diabetes, risco cardiovascular), com base em dados de entrada (idade, IMC, pressão)  - Estimativa moderado
