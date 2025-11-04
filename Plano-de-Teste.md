@@ -58,3 +58,14 @@ US08 - Buscar Historio do Paciente
 * Testes de compatibilidade: Testar o funcionamento em diferentes navegadores (Chrome, Firefox, Edge, Safari). Testar em diferentes dispositivos (desktop, tablet, smartphone).
 * Testes de acessibilidade: Usar leitores de tela para verificar se o site é acessível. Checar contraste de cores e navegação por teclado.
 
+
+### 6. Automação de teste
+- Testes da aplicação WEB automatizados com cypress
+
+### 7. Mapeamento dos dados de teste
+- Swagger: resources\swagger.json
+
+### 8. Defeitos conhecidos
+ID 1 - Relatório de Bug: Falhas de Responsividade na Tela "Dashboard Médico" (Mobile)
+ID 2 - Relatório de Bug: Falha de Acessibilidade - Contraste Insuficiente no Botão "Entrar"
+ID 3 - Relatório de Bug: Falha de Layout por Injeção de Longa String com dados de Paciente
