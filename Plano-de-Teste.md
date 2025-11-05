@@ -1,7 +1,7 @@
 ## Plano e Estratégia de Testes Adaptada para o sistema de Risco de Saúde
 
 ### 1. Épico e Estimativa Geral de Esforço em Testes
-- Calcular o risco de um paciente desenvolver uma condição de saúde (ex: diabetes, risco cardiovascular), com base em dados de entrada (idade, IMC, pressão)  - Estimativa moderado
+- Calcular o risco de um paciente desenvolver uma condição de saúde (ex: diabetes, risco cardiovascular), com base em dados de entrada (idade, IMC, pressão)  - Estimativa mediano
 
 ### 2. User Stories e Estimativa de Esforço em Testes
 * US01 - Registrar usuário - 6 horas
@@ -13,7 +13,7 @@
 * US07 - Calcular Risco e Registrar Histórico - 18 horas
 * US08 - Buscar Historio do Paciente - 6 horas
 
-### 3. Condições de teste e Camadas
+### 3 - Condições de teste e Camada (Interface gráfica)
 US01 - Registrar usuário
 * CT1 - Registrar usuário com dados válidos deve criar novo usuário com sucesso 
 * CT2 - Registrar usuário com campos obrigatórios ausentes deve retornar erro de validação 
